@@ -1,0 +1,9 @@
+# Nested git repositories
+**/.git/
+
+# Claude settings
+**/.claude/
+
+# OS specific files
+.DS_Store
+Thumbs.db
